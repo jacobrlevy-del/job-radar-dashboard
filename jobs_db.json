@@ -2,6 +2,34 @@
   "version": 1,
   "jobs": [
     {
+      "id": "d0fbc596654f",
+      "url": "https://www.linkedin.com/jobs/view/4496322626",
+      "title": "Credit Underwriter",
+      "company": "WeCheck",
+      "location": "Ramat Gan, Tel Aviv District, Israel",
+      "score": 76,
+      "description": "Title match on Underwriting",
+      "match_tags": [
+        "Underwriting"
+      ],
+      "status": "new",
+      "added_date": "2026-11-30"
+    },
+    {
+      "id": "d736fd05c67d",
+      "url": "https://www.linkedin.com/jobs/view/4494532744",
+      "title": "Onboarding &amp; Compliance Specialist",
+      "company": "Clearshift",
+      "location": "Lod, Center District, Israel",
+      "score": 82,
+      "description": "Title match on Compliance",
+      "match_tags": [
+        "Compliance"
+      ],
+      "status": "new",
+      "added_date": "2026-11-30"
+    },
+    {
       "id": "3d317d8458d5",
       "url": "https://www.linkedin.com/jobs/view/4496071833",
       "title": "Fraud Analyst - Student position",
