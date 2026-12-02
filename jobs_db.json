@@ -2,6 +2,20 @@
   "version": 1,
   "jobs": [
     {
+      "id": "5b61e37b50b1",
+      "url": "https://www.linkedin.com/jobs/view/4495187308",
+      "title": "Compliance Officer (UKGC)",
+      "company": "Anakatech Group",
+      "location": "Tel Aviv District, Israel",
+      "score": 82,
+      "description": "Title match on Compliance",
+      "match_tags": [
+        "Compliance"
+      ],
+      "status": "new",
+      "added_date": "2026-12-02"
+    },
+    {
       "id": "a665bed50897",
       "url": "https://www.linkedin.com/jobs/view/4494859639",
       "title": "Compliance Officer and DPO",
