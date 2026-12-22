@@ -2,6 +2,20 @@
   "version": 1,
   "jobs": [
     {
+      "id": "ca5c27e647fb",
+      "url": "https://www.linkedin.com/jobs/view/4503116830",
+      "title": "Senior Statutory Compliance &amp; Payables Specialist",
+      "company": "Palo Alto Networks",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "score": 70,
+      "description": "Title match on Compliance",
+      "match_tags": [
+        "Compliance"
+      ],
+      "status": "new",
+      "added_date": "2026-12-22"
+    },
+    {
       "id": "c7c50c9ea325",
       "url": "https://www.linkedin.com/jobs/view/4502206921",
       "title": "Cloud &amp; AI Risk Lead",
