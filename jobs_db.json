@@ -2,6 +2,20 @@
   "version": 1,
   "jobs": [
     {
+      "id": "66210e6e284b",
+      "url": "https://www.linkedin.com/jobs/view/4507588960",
+      "title": "Senior Fraud Analyst",
+      "company": "ExpressVPN",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "score": 78,
+      "description": "Title match on Fraud",
+      "match_tags": [
+        "Fraud"
+      ],
+      "status": "new",
+      "added_date": "2026-12-31"
+    },
+    {
       "id": "879c44f2f497",
       "url": "https://www.linkedin.com/jobs/view/4507526071",
       "title": "Compliance Officer",
